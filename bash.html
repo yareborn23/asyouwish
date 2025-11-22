@@ -1,0 +1,108 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> Wish </title>
+	<!-- style sheet -->
+	<link href="css/bash.css" rel="stylesheet">
+	<!-- Tab icon -->
+    <link rel="icon" href="../img/CJM.png">
+    <!-- fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Amatic+SC|Sacramento" rel="stylesheet">
+    <!-- Jquery -->
+    <script
+  src="https://code.jquery.com/jquery-3.3.1.min.js"
+  integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
+  crossorigin="anonymous"></script>
+    <!-- link to typed JS library -->
+    <script src="js/typed.js"></script>
+
+    <!-- Javascript -->
+	<script src="js/bash.js"></script>
+
+</head>
+	
+<body>
+	<main>
+	<section class="browser">
+	  <div class="browserbar">
+	    <button class="close"></button>
+	    <button class="min"></button>
+	    <button class="max"></button>
+	  </div>
+    <audio id="bashAudio" autoplay>
+    <source src="song.mp3" type="audio/mpeg">
+	</audio>
+
+	<script>
+
+  document.addEventListener('DOMContentLoaded', function() {
+      const audio = document.getElementById('bashAudio');
+      const playPromise = audio.play();
+      if (playPromise !== undefined) {
+          playPromise.catch(() => {
+              const btn = document.createElement('button');
+              btn.textContent = "Play Audio";
+              btn.style = "position:fixed;top:20px;left:20px;padding:10px 20px;font-size:16px;";
+              btn.onclick = () => {
+                  audio.play();
+                  btn.remove();
+              };
+              document.body.appendChild(btn);
+          });
+      }
+  });
+</script>
+	  <!-- typed text in paragraphs -->
+	  <div id="space">
+	  <div id="typed-strings">
+		<p>
+		 	Dear Moon. 
+		 	<br>
+I hope your day is filled with light.
+<br>
+I hope you're surrounded by people who bring out the best version of you.
+<br>
+I hope you're blessed with the kind of good things that can only come from Him.
+<br>
+I hope the world is gentle with you, the hereafter is evenkinder.
+and I hope God, I really hope selfishly you're so happy and at peace that you never even need to remember me.
+<br>
+For the love of God, I actually mean that.
+<br>
+This isn't a plea.
+<br>
+It's a prayer.
+<br>
+I've let go, but I'll never pretend you didn't mean anything
+<br>
+You were one of the most beautiful things to ever happen
+to me, and you mattered more than I'd like to admit.
+<br>
+Even though I know with certainty that we didn't
+weigh the same on each other's hearts now, I promise what I felt
+was still real.
+<br>
+bcs u're the only one who steals the glance.
+<br>
+		 	Happy Birthday.
+			</p>
+
+
+	</div>
+
+	<span id="typed"></span>
+</div>
+	  
+	</section>
+</main>
+
+
+
+	
+
+
+
+<!-- Using type.js library to create typing effects this library is included in JS file  -->
+</body>
+</html>
